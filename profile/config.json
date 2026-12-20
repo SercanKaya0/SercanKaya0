@@ -1,0 +1,70 @@
+{
+  "username": "SercanKaya0",
+  "name": "SERCAN",
+  "role": "iOS and Flutter developer",
+  "location": "Turkey",
+  "accent": "#E1141A",
+  "photo": { "file": "avatar.jpg", "crop": { "left": 98, "top": 42, "size": 280 } },
+  "about": [
+    { "message": "building Loodos Street, a 3D street of client projects", "date": "Dec 2026" },
+    { "message": "put together a team of Claude agents for iOS work", "date": "Nov 2026" },
+    { "message": "prototyped a scroll-driven 3D page for Loodos", "date": "Nov 2026" },
+    { "message": "published iOS hiring cases, junior to senior", "date": "Jun 2025" },
+    { "message": "released network_manager, a Flutter package", "date": "Oct 2021" },
+    { "message": "init: joined GitHub", "date": "Jan 2020" }
+  ],
+  "stack": [
+    { "name": "Swift", "icon": "swift" },
+    { "name": "iOS", "icon": "apple" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Socket.io", "icon": "socketdotio" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Realm", "icon": "realm" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Jenkins", "icon": "jenkins" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "loodos-street",
+      "url": "https://github.com/SercanKaya0/loodos-street",
+      "description": "An isometric 3D street where every shop is a Loodos client project.",
+      "language": "JavaScript", "color": "#f1e05a",
+      "tags": ["three.js", "webgl"]
+    },
+    {
+      "name": "ios-agent-team",
+      "url": "https://github.com/SercanKaya0/ios-agent-team",
+      "description": "A ready-made team of Claude agents and skills for iOS development.",
+      "language": "Markdown", "color": "#083fa1",
+      "tags": ["claude", "agents", "ios"]
+    },
+    {
+      "name": "loodos-web-ai",
+      "url": "https://github.com/SercanKaya0/loodos-web-ai",
+      "description": "Experimental prototypes for the Loodos website, with a scroll-driven 3D tour.",
+      "language": "CSS", "color": "#663399",
+      "tags": ["webgl", "prototype"]
+    },
+    {
+      "name": "network_manager",
+      "url": "https://github.com/SercanKaya0/network_manager",
+      "description": "A Flutter package for managing network requests.",
+      "language": "Dart", "color": "#00B4AB",
+      "tags": ["flutter", "package"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/SercanKaya0" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/sercankya" },
+    { "label": "Medium", "icon": "medium", "url": "https://medium.com/@sercan.kaya" },
+    { "label": "X", "icon": "x", "url": "https://twitter.com/ssercankaya" }
+  ]
+}
